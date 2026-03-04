@@ -118,6 +118,7 @@
 * https://app.koyfin.com/ - A market "dashboard".  More readily/easily shows you things than a broker might.
 * https://www.chartmill.com/home - Similar to the above, but more focused on fundamental analysis and additional tools.
 * https://grufity.com/ - Lots of information packed together which makes a tough UX, but a lot of information, nonetheless.
+* https://igotfomo.com/ - AI-powered stock screener with convergence signals across 6,000+ stocks, options flow, backtesting, and free embeddable ticker widget.
 * https://bitcoin.ninja/ - Crypto.
 
 ## Sentiment/News/Social Media
